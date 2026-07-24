@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>JUMP AI Builder</title>
+
+<link rel="stylesheet"
+href="assets/css/style.css">
+
+</head>
+
+<body>
+
+
+<header>
+
+<div class="logo">
+
+<h1>JUMP AI Builder</h1>
+
+<p>Commercial Copilot + Sales Intelligence</p>
+
+</div>
+
+</header>
+
+
+
+<nav>
+
+<ul>
+
+<li>Dashboard</li>
+
+<li>AI Builder</li>
+
+<li>Kommo CRM</li>
+
+<li>Sales Intelligence</li>
+
+<li>Clientes</li>
+
+<li>Relatórios</li>
+
+<li>Configurações</li>
+
+</ul>
+
+</nav>
+
+
+
+<section class="container">
+
+
+<div class="card">
+
+<h2>Commercial Copilot</h2>
+
+<p>
+Análise Comercial Inteligente.
+</p>
+
+<button>
+
+Abrir
+
+</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>Sales Intelligence</h2>
+
+<p>
+
+Analisar Leads em Tempo Real.
+
+</p>
+
+<button>
+
+Abrir
+
+</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>Kommo CRM</h2>
+
+<p>
+
+Sincronização Automática.
+
+</p>
+
+<button>
+
+Sincronizar
+
+</button>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h2>AI Builder</h2>
+
+<p>
+
+Criar novos Agentes.
+
+</p>
+
+<button>
+
+Criar
+
+</button>
+
+</div>
+
+
+
+
+</section>
+
+
+<footer>
+
+<p>
+
+JUMP Tecnologia © 2026
+
+</p>
+
+</footer>
+
+
+
+<script src="assets/js/app.js"></script>
+
+</body>
+
+</html>
